@@ -1,5 +1,3 @@
-# MemwLib
-
 Welcome to MemwLib, your solution for making HTTP interactions a breeze! If you're familiar with `Express.Js`, navigating MemwLib will feel like second nature, albeit with a C# twist.
 
 ### But what is MemwLib?
