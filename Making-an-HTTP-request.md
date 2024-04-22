@@ -13,7 +13,7 @@ public static class Program
             Url = "https://example.com/api/data",
             Method = RequestMethodType.Get, // can be any of the other methods.
 
-            Headers = new HeaderCollection()
+            Headers = (HeaderCollection)new HeaderCollection()
                           .Add("Header-Key", "Value"),
 
             Body = new StringBody("Hello, I'm a body!")
@@ -97,7 +97,7 @@ public static class Program
             Url = "https://example.com/api/data",
             Method = RequestMethodType.Get,
 
-            Headers = new HeaderCollection()
+            Headers = (HeaderCollection)new HeaderCollection()
                           .Add("Header-Key", "Value"),
 
             Body = new StringBody("Hello, I'm a body!")
